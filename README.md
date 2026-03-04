@@ -210,3 +210,5 @@ app1  → inserts into → app1db
 app2  → inserts into → app2db
    ↓
 Azure PostgreSQL Flexible Server
+
+Testing url : http://4.172.18.112/app1/add_user/Jojin
